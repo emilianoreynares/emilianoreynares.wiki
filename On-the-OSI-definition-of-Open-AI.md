@@ -9,6 +9,6 @@ And the last point is the controversial one for the organizations keen to releas
 _Not to mention potential violations to content licensing at training stage_.
 
 
-## References
+#### References
 
 * [Article](https://www.theverge.com/2024/10/28/24281820/open-source-initiative-definition-artificial-intelligence-meta-llama) on The Verge commenting on the topic.
