@@ -1,3 +1,6 @@
+#### [Semantics are going mainstream](wiki/semantics-are-going-mainstream)
+SAP, Samsung, Forbes among other big names involved on the semantics field.
+
 #### [On the OSI definition of Open AI](wiki/on-the-osi-definition-of-open-ai)
 Would companies be willing to share the training data of their models?
 
