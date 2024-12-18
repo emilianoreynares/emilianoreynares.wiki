@@ -6,3 +6,6 @@ Would companies be willing to share the training data of their models?
 
 #### [From universal languages to medical terminologies](wiki/from-universal-languages-to-medical-terminologies)
 What do medical terminologies and a 17th-century essay have in common?
+
+#### [Would you pursue a PhD again?](wiki/would-you-pursue-a-phd-again)
+Yes! but why?
