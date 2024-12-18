@@ -24,3 +24,6 @@ Cost-effectiveness is crucial, it’s not the sole criterion though.
 
 #### [A DCAT profile for health care real-world data (RWD)](wiki/A-DCAT-profile-for-health-care-real‐world-data)
 Our metadata profile to fully reap the benefits of RWD, as unveiled at the SWAT4HCLS 2024 Conference.
+
+#### [The EMA Data Quality Framework for data-driven regulatory decision-making](The-EMA-Data-Quality-Framework-for-data‐driven-regulatory-decision‐making)
+Observing the evolution and convergence of data quality proposals into a similar approach, regardless of industry origin.
