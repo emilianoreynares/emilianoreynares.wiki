@@ -9,6 +9,6 @@ The three-tiered data quality score system adeptly serves various use cases:
 * Dimensional scores to provide targeted insights for consumers with particular needs.
 * Detailed dimensional scores to offer a roadmap for data teams to prioritize improvements.
 
-The recently published European Medicines Agency’s data quality [framework](https://www.linkedin.com/feed/update/urn:li:activity:7140362170709499904/) for data-driven regulatory decision-making] parallels this approach. It outlines data quality considerations, defines quality dimensions, describes metrics, and analyzes actions and metrics for diverse use cases.
+The recently published European Medicines Agency’s data quality [framework](https://www.linkedin.com/feed/update/urn:li:activity:7140362170709499904/) for data-driven regulatory decision-making parallels this approach. It outlines data quality considerations, defines quality dimensions, describes metrics, and analyzes actions and metrics for diverse use cases.
 
 Observing the evolution and convergence of data quality proposals into a similar approach, regardless of industry origin, is indeed compelling.
