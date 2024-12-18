@@ -18,3 +18,6 @@ Your business glossary is the bedrock of your domain language, defining key term
 
 #### [Why not a DSL instead of a Domain Ontology?](wiki/Why-not-a-DSL-instead-of-a-Domain-Ontology%3F)
 A colleague asked me this question while walking around the London’s Covent Garden district, before a conference.
+
+#### [How to weigh the value we generate?](/wiki/How-to-weigh-the-value-we-generate%3F)
+Cost-effectiveness is crucial, it’s not the sole criterion though
