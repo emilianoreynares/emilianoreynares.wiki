@@ -12,3 +12,6 @@ Yes! but why?
 
 #### [Taxonomies for saving life on Earth](wiki/Taxonomies-for-saving-life-on-Earth)
 Why do we have to invest on taxonomies if we want to save life on Earth?
+
+#### [Evolve your Business Glossary into a Domain Ontology](wiki/Build-your-Domain-Ontology-out-of-your-Business-Glossary)
+Your business glossary is the bedrock of your domain language, defining key terms that keep your business ticking. But what if you could take it a step further?
