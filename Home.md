@@ -9,3 +9,6 @@ What do medical terminologies and a 17th-century essay have in common?
 
 #### [Would you pursue a PhD again?](wiki/Would-you-pursue-a-PhD-again%3F)
 Yes! but why?
+
+#### [Taxonomies for saving life on Earth](wiki/Taxonomies-for-saving-life-on-Earth)
+Why do we have to invest on taxonomies if we want to save life on Earth?
