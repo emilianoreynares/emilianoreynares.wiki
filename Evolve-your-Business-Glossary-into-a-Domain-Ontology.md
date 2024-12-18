@@ -4,14 +4,14 @@ Consider this: “A Customer is an individual or organization that purchases goo
 
 In this single sentence, we unearth:
 
-📚 Other terms: individual, organization, good, service, company.
-🌳 Term hierarchies: goods and services are types of assets that can be purchased.
-🎭 Term’s roles: Is an individual a type of customer, or is it the role they play when purchasing an asset?
-💞 Relationships among terms: a customer purchases things from a company.
+* Other terms: individual, organization, good, service, company.
+* Term hierarchies: goods and services are types of assets that can be purchased.
+* Term’s roles: Is an individual a type of customer, or is it the role they play when purchasing an asset?
+* Relationships among terms: a customer purchases things from a company.
 
 By building an ontology, you’re not just defining terms - you’re mapping out their intricate relationships and roles. 
 
 The benefits?
 
-🛠️ Improved Data Governance: Ensure consistent use of terms AND their relationships across your organization.
-🧩 Enhanced Data Integration: Use your ontology as a framework to align data from disparate sources to business concepts.
+* Improved Data Governance: Ensure consistent use of terms AND their relationships across your organization.
+* Enhanced Data Integration: Use your ontology as a framework to align data from disparate sources to business concepts.
