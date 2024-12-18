@@ -15,3 +15,6 @@ Why do we have to invest on taxonomies if we want to save life on Earth?
 
 #### [Evolve your Business Glossary into a Domain Ontology](wiki/Build-your-Domain-Ontology-out-of-your-Business-Glossary)
 Your business glossary is the bedrock of your domain language, defining key terms that keep your business ticking. But what if you could take it a step further?
+
+#### [Why not a DSL instead of a Domain Ontology?](wiki/Why-not-a-DSL-instead-of-a-Domain-Ontology%3F)
+A colleague asked me this question while walking around the London’s Covent Garden district, before a conference.
