@@ -22,5 +22,5 @@ A colleague asked me this question while walking around the London’s Covent Ga
 #### [How to weigh the value we generate?](/wiki/How-to-weigh-the-value-we-generate%3F)
 Cost-effectiveness is crucial, it’s not the sole criterion though.
 
-#### [A DCAT profile for health care real-world data (RWD)](/wiki/A-DCAT-profile-for-health-care-real‐world-data)
+#### [A DCAT profile for health care real-world data (RWD)](wiki/A-DCAT-profile-for-health-care-real‐world-data)
 Our metadata profile to fully reap the benefits of RWD, as unveiled at the SWAT4HCLS 2024 Conference.
