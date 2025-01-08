@@ -33,4 +33,4 @@ But it's not enough. To fully reap RWD’s benefits, we need:
 
 Developed with [Andrea Splendiani](https://www.linkedin.com/in/andreasplendiani/) and [Hanne van Ballegooijen](https://www.linkedin.com/in/hanne-van-ballegooijen-aa7b597/), our RWD metadata profile (a DCAT Profile) tackles these needs head-on, as it was recently unveiled at the [SWAT4HCLS 2024 Conference](https://www.swat4ls.org/workshops/leiden2024/) 
 
-While the proceedings are not available yet, you can [watch the presentation](https://www.youtube.com/watch?v=2-UjRusDUTc) at the conference ;)
+You can [read](https://ceur-ws.org/Vol-3890/paper-13.pdf) the proceedings of the talk and [watch](https://www.youtube.com/watch?v=2-UjRusDUTc) the recording of the presentation at the conference ;)
